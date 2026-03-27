@@ -1,0 +1,104 @@
+[
+  {
+    "Imie": "Janek",
+    "Nazwisko": "Dzialowy",
+    "Stanowisko": "Junior Developer",
+    "Zatrudniony": "2026-03-26T21:04:14.1154995+01:00",
+    "Logi": [
+      "26.03.2026   |   Utworzenie pracownika",
+      "26.03.2026.20.28.33   |   Utworzenie pracownika",
+      "26.03.2026.20.32.38   |   Utworzenie pracownika",
+      "26.03.2026.20.40.04   |   Utworzenie pracownika",
+      "26.03.2026.20.52.07   |   Utworzenie pracownika",
+      "26.03.2026.21.00.04   |   Utworzenie pracownika",
+      "26.03.2026.21.04.14   |   Utworzenie pracownika"
+    ]
+  },
+  {
+    "Imie": "Przemek",
+    "Nazwisko": "Wisniewski",
+    "Stanowisko": "Senior Developer",
+    "Zatrudniony": "2026-03-26T21:04:14.1166615+01:00",
+    "Logi": [
+      "26.03.2026   |   Utworzenie pracownika",
+      "26.03.2026.20.28.33   |   Utworzenie pracownika",
+      "26.03.2026.20.32.38   |   Utworzenie pracownika",
+      "26.03.2026.20.40.04   |   Utworzenie pracownika",
+      "26.03.2026.20.52.07   |   Utworzenie pracownika",
+      "26.03.2026.21.00.04   |   Utworzenie pracownika",
+      "26.03.2026.21.04.14   |   Utworzenie pracownika"
+    ]
+  },
+  {
+    "Imie": "Krystian",
+    "Nazwisko": "Portugalczyk",
+    "Stanowisko": "Stazysta",
+    "Zatrudniony": "2026-03-26T21:04:14.1166615+01:00",
+    "Logi": [
+      "26.03.2026.20.28.56   |   Utworzenie pracownika",
+      "26.03.2026.20.32.38   |   Utworzenie pracownika",
+      "26.03.2026.20.40.04   |   Utworzenie pracownika",
+      "26.03.2026.20.40.29   |   Zmiana stanowiska: Stazysta -\u003E JrDeveloper",
+      "26.03.2026.20.40.38   |   Zmiana stanowiska: JrDeveloper -\u003E Stazysta",
+      "26.03.2026.20.52.07   |   Utworzenie pracownika",
+      "26.03.2026.21.00.04   |   Utworzenie pracownika",
+      "26.03.2026.21.04.14   |   Utworzenie pracownika"
+    ]
+  },
+  {
+    "Imie": "Grzegorz",
+    "Nazwisko": "Mostek",
+    "Stanowisko": "Kierownik",
+    "Zatrudniony": "2026-03-26T21:04:14.1166615+01:00",
+    "Logi": [
+      "26.03.2026.20.32.55   |   Utworzenie pracownika",
+      "26.03.2026.20.40.04   |   Utworzenie pracownika",
+      "26.03.2026.20.52.07   |   Utworzenie pracownika",
+      "26.03.2026.21.00.04   |   Utworzenie pracownika",
+      "26.03.2026.21.04.14   |   Utworzenie pracownika"
+    ]
+  },
+  {
+    "Imie": "Lena",
+    "Nazwisko": "Pacho\u0142ek",
+    "Stanowisko": "Mid Developer",
+    "Zatrudniony": "2026-03-26T21:04:14.1166615+01:00",
+    "Logi": [
+      "26.03.2026.20.52.36   |   Utworzenie pracownika",
+      "26.03.2026.21.00.04   |   Utworzenie pracownika",
+      "26.03.2026.21.00.07   |   Zmieniam status obecno\u015Bci! Status: jest w pracy",
+      "26.03.2026.21.00.17   |   Lena Pacho\u0142ek Rozpoczynam prace jako programista mid. Otwieram Visual Studio i zaczynam kodowa\u0107.",
+      "26.03.2026.21.00.17   |   Programuj\u0119!",
+      "26.03.2026.21.00.17   |   Wykonuj\u0119 prac\u0119 jako programista mid! - Koduj\u0119 bardziej z\u0142o\u017Cone funkcje i ucz\u0119 si\u0119 nowych technologii.",
+      "26.03.2026.21.04.14   |   Utworzenie pracownika"
+    ]
+  },
+  {
+    "Imie": "Krzysztof",
+    "Nazwisko": "Traktor",
+    "Stanowisko": "Junior Developer",
+    "Zatrudniony": "2026-03-26T21:04:14.1166615+01:00",
+    "Logi": [
+      "26.03.2026.21.00.52   |   Utworzenie pracownika",
+      "26.03.2026.21.04.14   |   Utworzenie pracownika"
+    ]
+  },
+  {
+    "Imie": "Angelika",
+    "Nazwisko": "Cygan",
+    "Stanowisko": "Stazysta",
+    "Zatrudniony": "2026-03-26T21:04:36.6391869+01:00",
+    "Logi": [
+      "26.03.2026.21.04.36   |   Utworzenie pracownika"
+    ]
+  },
+  {
+    "Imie": "Mini",
+    "Nazwisko": "Kot",
+    "Stanowisko": "Kierownik",
+    "Zatrudniony": "2026-03-26T21:05:21.1649609+01:00",
+    "Logi": [
+      "26.03.2026.21.05.21   |   Utworzenie pracownika"
+    ]
+  }
+]
